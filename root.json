@@ -1,0 +1,67 @@
+{
+    "_type": "root",
+    "expires": "2036-11-25T14:19:10Z",
+    "keys": {
+        "5ec921dc94e04813b38a5af78a63fb0c5c47563b77a8f5c64bb3d216ca8e12b0": {
+            "keytype": "ed25519",
+            "keyval": {
+                "public": "47996468f0f993c7e6b7abee885eee4caf936bb18a65f674b24e386da0f438b1"
+            },
+            "scheme": "ed25519"
+        },
+        "7dae53ff81ed9fae9bd508f288943ee3f472ad58b6f744da9df31b30d23657ea": {
+            "keytype": "ed25519",
+            "keyval": {
+                "public": "87baebb8592656fb4251342a64415a53a7742e4a7064601055751200502896e3"
+            },
+            "scheme": "ed25519"
+        },
+        "ddb9d4d985d9238fbf85a50decf1d5b08abc6883565c456011a76c11f3dae4c3": {
+            "keytype": "ed25519",
+            "keyval": {
+                "public": "b0cad2956ce8b7af3f6de6ddb9a9ae36d8cd84daf5ab7f30bd9bdeb5edfad0b3"
+            },
+            "scheme": "ed25519"
+        },
+        "e5f803e658831dc93bbb41a65967f91f729df99be9d6ec4d281b41c9d2241197": {
+            "keytype": "ed25519",
+            "keyval": {
+                "public": "bcd50af089f384eeab128c63f6743ff4ed32522cb62a60872e12341451337800"
+            },
+            "scheme": "ed25519"
+        }
+    },
+    "roles": {
+        "root": {
+            "keyids": [
+                "7dae53ff81ed9fae9bd508f288943ee3f472ad58b6f744da9df31b30d23657ea"
+            ],
+            "threshold": 1
+        },
+        "snapshot": {
+            "keyids": [
+                "e5f803e658831dc93bbb41a65967f91f729df99be9d6ec4d281b41c9d2241197"
+            ],
+            "threshold": 1
+        },
+        "targets": {
+            "keyids": [
+                "ddb9d4d985d9238fbf85a50decf1d5b08abc6883565c456011a76c11f3dae4c3"
+            ],
+            "threshold": 1
+        },
+        "timestamp": {
+            "keyids": [
+                "5ec921dc94e04813b38a5af78a63fb0c5c47563b77a8f5c64bb3d216ca8e12b0"
+            ],
+            "threshold": 1
+        }
+    },
+    "signatures": [
+        {
+            "keyid": "7dae53ff81ed9fae9bd508f288943ee3f472ad58b6f744da9df31b30d23657ea",
+            "sig": "al/7fnfkGbBCBVNPpEdC0eaMXTPLwy58Mtxs+0jhnZwNQshnGxFQTYQ+KK08a4R/B+aMRbATSPMSRUkpXWmJDg=="
+        }
+    ],
+    "version": 1
+}

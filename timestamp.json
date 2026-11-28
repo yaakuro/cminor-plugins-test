@@ -1,0 +1,20 @@
+{
+    "_type": "timestamp",
+    "expires": "2026-12-05T14:19:12Z",
+    "meta": {
+        "snapshot.json": {
+            "hashes": {
+                "sha256": "602bbe381e6013e48866d0e05c209c5c5604f91ba08bf3e1aa6298ed88515243"
+            },
+            "length": 573,
+            "version": 5
+        }
+    },
+    "signatures": [
+        {
+            "keyid": "5ec921dc94e04813b38a5af78a63fb0c5c47563b77a8f5c64bb3d216ca8e12b0",
+            "sig": "PObZdbQzCRNfYiLjQQDQ/lYfewc9X8KAZkZ5esE59KQ4vNgtzLFd+AaCfjBIyKfrDXMKwOm2BVxB67uG+ZM8Bg=="
+        }
+    ],
+    "version": 5
+}

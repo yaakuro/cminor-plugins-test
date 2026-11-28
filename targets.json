@@ -1,0 +1,156 @@
+{
+    "_type": "targets",
+    "expires": "2027-05-27T14:19:12Z",
+    "signatures": [
+        {
+            "keyid": "ddb9d4d985d9238fbf85a50decf1d5b08abc6883565c456011a76c11f3dae4c3",
+            "sig": "N34DfR5huw9TInAL0lkFaDz2ZroyjcgM7kIM9bVqwjUyMYfNkns0MSTGsj3jP5f1U0wMAuVHjBcKrHKNROhACg=="
+        }
+    ],
+    "targets": {
+        "plugins/org.cminor.hello/0.1.0/org.cminor.hello-0.1.0-linux-x86_64.zip": {
+            "custom": {
+                "apiVersion": "1.0",
+                "arch": "x86_64",
+                "channel": "stable",
+                "dependencies": [
+                    "org.cminor.core"
+                ],
+                "dependencyVersions": {
+                },
+                "description": "Reference plugin demonstrating the CMinor SDK.",
+                "minHostVersion": "0.1.0",
+                "name": "Hello Plugin",
+                "notes": "Initial test version",
+                "os": "linux",
+                "pluginId": "org.cminor.hello",
+                "releasedAt": "2026-11-28T14:19:10Z",
+                "requiredQt": "",
+                "rollout": 100,
+                "vendor": "CMinor",
+                "version": "0.1.0",
+                "yankReason": "",
+                "yanked": false
+            },
+            "hashes": {
+                "sha256": "b55707415da4672a067987c2f5cd97bc94f04b6e4201133f396029a6ea2dda2c"
+            },
+            "length": 1182289
+        },
+        "plugins/org.cminor.hello/0.2.0/org.cminor.hello-0.2.0-linux-x86_64.zip": {
+            "custom": {
+                "apiVersion": "1.0",
+                "arch": "x86_64",
+                "channel": "stable",
+                "dependencies": [
+                    "org.cminor.core"
+                ],
+                "dependencyVersions": {
+                },
+                "description": "Reference plugin demonstrating the CMinor SDK.",
+                "minHostVersion": "0.1.0",
+                "name": "Hello Plugin",
+                "notes": "Adds a rainbow",
+                "os": "linux",
+                "patches": [
+                    {
+                        "basePath": "plugins/org.cminor.hello/0.1.0/org.cminor.hello-0.1.0-linux-x86_64.zip",
+                        "from": "0.1.0",
+                        "length": 942,
+                        "path": "plugins/org.cminor.hello/0.2.0/org.cminor.hello-0.2.0-linux-x86_64-from-0.1.0.zip",
+                        "sha256": "ef6b902b4e3adea63c1cf76b89ca196db523c347db117a2880c8fce46380f78c"
+                    }
+                ],
+                "pluginId": "org.cminor.hello",
+                "releasedAt": "2026-11-28T14:19:10Z",
+                "requiredQt": "",
+                "rollout": 100,
+                "vendor": "CMinor",
+                "version": "0.2.0",
+                "yankReason": "",
+                "yanked": false
+            },
+            "hashes": {
+                "sha256": "cd4194cef8f6fc00268662f65feda4dde06ad725c3151f2c356512fffacf2447"
+            },
+            "length": 1182291
+        },
+        "plugins/org.cminor.hello/0.3.0/org.cminor.hello-0.3.0-linux-x86_64.zip": {
+            "custom": {
+                "apiVersion": "1.0",
+                "arch": "x86_64",
+                "channel": "stable",
+                "dependencies": [
+                    "org.cminor.core"
+                ],
+                "dependencyVersions": {
+                },
+                "description": "Reference plugin demonstrating the CMinor SDK.",
+                "minHostVersion": "0.1.0",
+                "name": "Hello Plugin",
+                "notes": "Second test update",
+                "os": "linux",
+                "patches": [
+                    {
+                        "basePath": "plugins/org.cminor.hello/0.2.0/org.cminor.hello-0.2.0-linux-x86_64.zip",
+                        "from": "0.2.0",
+                        "length": 942,
+                        "path": "plugins/org.cminor.hello/0.3.0/org.cminor.hello-0.3.0-linux-x86_64-from-0.2.0.zip",
+                        "sha256": "5670fd6ab30cb2ba37351194f171f0a3cdf72081de27095c0aa48f418deb7a7e"
+                    }
+                ],
+                "pluginId": "org.cminor.hello",
+                "releasedAt": "2026-11-28T14:19:11Z",
+                "requiredQt": "",
+                "rollout": 100,
+                "vendor": "CMinor",
+                "version": "0.3.0",
+                "yankReason": "",
+                "yanked": false
+            },
+            "hashes": {
+                "sha256": "df6c818d3b6d0adb6b1b03d51037ad833934224061db9813606bc7429b278541"
+            },
+            "length": 1182291
+        },
+        "plugins/org.cminor.hello/0.4.0/org.cminor.hello-0.4.0-linux-x86_64.zip": {
+            "custom": {
+                "apiVersion": "1.0",
+                "arch": "x86_64",
+                "channel": "stable",
+                "dependencies": [
+                    "org.cminor.core"
+                ],
+                "dependencyVersions": {
+                },
+                "description": "Reference plugin demonstrating the CMinor SDK.",
+                "minHostVersion": "0.1.0",
+                "name": "Hello Plugin",
+                "notes": "Hidden rollout test",
+                "os": "linux",
+                "patches": [
+                    {
+                        "basePath": "plugins/org.cminor.hello/0.3.0/org.cminor.hello-0.3.0-linux-x86_64.zip",
+                        "from": "0.3.0",
+                        "length": 942,
+                        "path": "plugins/org.cminor.hello/0.4.0/org.cminor.hello-0.4.0-linux-x86_64-from-0.3.0.zip",
+                        "sha256": "5cad57755045baa90c90ce9b72447e7d6dff0cd65e9e65ce139dc2a4d5e50a25"
+                    }
+                ],
+                "pluginId": "org.cminor.hello",
+                "releasedAt": "2026-11-28T14:19:11Z",
+                "requiredQt": "",
+                "rollout": 0,
+                "vendor": "CMinor",
+                "version": "0.4.0",
+                "yankReason": "",
+                "yanked": false
+            },
+            "hashes": {
+                "sha256": "fbdae3ef331d5781db06aa6e4ff3847df8be2ec3db30d168acb77a4ae8b9a6fb"
+            },
+            "length": 1182291
+        }
+    },
+    "version": 5
+}
